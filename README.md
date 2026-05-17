@@ -10,7 +10,7 @@
 ## Мои навыки
 
 - Python
-- Git и GutHub
+- Git и GitHub
 
 ## Фото
 
